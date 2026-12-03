@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Snufmin.Moominland Docs
+  structure:
+    - type: space
+      key: snufkin-federation-docs
+      title: Snufmin.Moominland Docs
+      path: docs
+      default: true
+      content:
+        directory: ./snufkin-federation
