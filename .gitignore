@@ -1,0 +1,7 @@
+# Obsidian volatile UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+snufkin-federation/.obsidian/workspace.json
+snufkin-federation/.obsidian/workspace-mobile.json
+Thumbs.db
+.DS_Store
