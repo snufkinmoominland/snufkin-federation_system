@@ -27,6 +27,7 @@ updated: 2026-12-04
   - [[Process Memory Layout & กลไกช่องโหว่ Buffer Overflow (ระดับ RAM)]]
   - [[สถิติส่วนแบ่งตลาดระบบปฏิบัติการโลก (Statcounter OS Market Share) & การวิเคราะห์ Attack Surface]]
 - **`04 - Auth & Hardware Security`**
+  - [[สถาปัตยกรรม True MPC-TSS, ห้องนิรภัยฮาร์ดแวร์ TEE + mTLS Remote Attestation & โค้ด C แบบ Constant-Time]]
 - **`05 - Quantum & PQC`**
   - [[Deterministic PRNG (Pseudo-Random Number Generator)]]
   - [[Deterministic Pseudo-randomness]]
@@ -50,6 +51,8 @@ updated: 2026-12-04
   - [[รับมือภัย AiTM & Vishing บน M365 (Vortex & Cinder) - FIDO2, Token Protection, KQL & IR Playbook]]
   - [[วิเคราะห์ภัย Event-Driven Phishing แอบอ้าง M365 ล่ม (EX1550543) & ชุดคำสั่ง KQL ล่า SigninLogs]]
 - **`04 - Data Breach Cases`**
+  - [[กรณีศึกษาข้อมูลผู้โดยสารการบินไทยรั่วไหลผ่านระบบ Amadeus GDS & มาตรการยกระดับไซเบอร์ภาคการเงินไทย (ธปท.)]]
+  - [[ช่องโหว่ Web3Auth (tKey) ดูดทรัพย์ Keplr Wallet & คู่มือจัดเก็บคริปโตด้วย SLIP-39 Shamir Backup + Multi-Sig]]
   - [[เหตุการณ์ความปลอดภัย pCloud Pass - Internal API Abuse, Shadow IT Hunting & Sentinel Playbook]]
   - [[เหตุเจาะระบบ College Board (SAT & CSS Profile) - AI-Assisted Breach & Detection Pack]]
   - [[แคมเปญ OPTIMJACK (CVE-2026-132224 บน Optimizely) - Crypto Clipper, Card Skimmer, iOS Exploit & กฎ SIEM]]
@@ -58,6 +61,7 @@ updated: 2026-12-04
 - **`01 - OWASP Top 10 & Web Exploits`**
   - [[CVE-2026-125812 - ช่องโหว่ WP Rocket Unauthenticated RCE, Cloudflare WAF & Sentinel Auto-Block]]
   - [[CVE-2026-131914 - ช่องโหว่ ASP.NET Idunno.AntiCsrf Deserialization RCE, KQL & กฎ WAF]]
+  - [[กรณีศึกษา Apache Felix (admin-admin) & Encoded Slash (%2F) Bypass - ตั้งค่า Nginx-HAProxy & ทดสอบด้วย cURL-Burp Suite]]
   - [[ช่องโหว่วิกฤต PHP (CVE-2026-115560 Upload Progress RCE & CVE-2026-126714 phpAfterShell) - WAF & Linux DFIR]]
   - [[สถาปัตยกรรมป้องกันสคริปต์ฝั่ง Client - Strict CSP, DOM Integrity Monitor, FastAPI Collector & Wazuh-Elastic]]
 - **`02 - Series คิดแบบแฮกเกอร์`**
@@ -97,11 +101,13 @@ updated: 2026-12-04
   - [[Sentinel SOAR Playbook - สั่ง Block Sign-in & Revoke M365 Sessions อัตโนมัติสกัด AiTM (ARM Template)]]
   - [[คู่มือ Wazuh Active Response ตัดเน็ตอัตโนมัติ - firewall-drop, route-null, netsh & PowerShell STDIN]]
 - **`02 - SIEM, Logs & Sigma Rules`**
+  - [[คู่มือ ModSecurity WAF & การจูน OWASP CRS ลด False Positive ร่วมกับ ELK KQL, Splunk SPL & Slack Alert]]
   - [[สถาปัตยกรรม Wazuh + ELK Stack - ระบบ SIEM-XDR & Data Pipeline แบบเรียลไทม์]]
 - **`03 - Zero Trust & Firewall`**
   - [[สถาปัตยกรรมเครือข่าย Spine-Leaf vs Zero Trust Architecture (Micro-segmentation)]]
 - **`04 - OS & AD Hardening`**
   - [[BloodHound - Active Directory Attack Path Management]]
+  - [[คู่มือ Hardening Windows สกัดมัลแวร์ & สคริปต์แฝง - PUA, Firewall Outbound, ปิด WSH & ถอน PowerShell 2.0]]
   - [[คู่มือตั้งค่า AppLocker & WDAC ควบคุมแอป Microsoft Store (Intune OMA-URI & GPO)]]
   - [[คู่มือตั้งค่า Conditional Access & บัญชีฉุกเฉิน Break-Glass Account พร้อม Azure Monitor Alert]]
 - **`05 - Threat Hunting & OSINT`**
@@ -113,6 +119,7 @@ updated: 2026-12-04
   - [[มัลแวร์ Android TZRat - แอบสตรีมหน้าจอผ่าน ADB + scrcpy ขโมย OTP, เกณฑ์ MDM & IR Playbook]]
   - [[มัลแวร์ Retadup USB Worm & CoffeeLoader (GPU Sandbox Evasion) - Sysmon, Sigma & YARA]]
   - [[มัลแวร์ SYS010 & Browser Management Abuse - Sigma, KQL, Remediate-SYS010.ps1 & IR Playbook]]
+  - [[รับมือภัย Proxyware แฝงไฟล์เกมเถื่อนบน Windows - การไล่ล่าด้วย netstat-taskkill & ซ่อมไฟล์ระบบ DISM-SFC]]
 - **`02 - Digital Forensics (DFIR)`**
   - [[IR & Containment Playbook - รับมือเครื่องติดมัลแวร์ SoftwareOK Python RAT (py_client_dsv2)]]
   - [[Volatility 3 - Memory Forensics Framework]]
@@ -123,12 +130,14 @@ updated: 2026-12-04
 
 ### 📁 `08 - ความปลอดภัย AI & ระบบเอเจนต์อัจฉริยะ (AI Security)`
 - **`01 - Shadow AI & OWASP LLM`**
+  - [[การรับมือความเสี่ยง Shadow AI ในองค์กร - กรอบป้องกัน 5 ระดับ & บูรณาการ ISO 27001 + ISO 42001]]
 - **`02 - AI Agents & MCP Security`**
   - [[คู่มือ SERP API สำหรับ AI Agent, RAG Grounding & งาน OSINT (Python & 8 ผู้ให้บริการ)]]
   - [[รับมือภัย ARTEX Multi-Agent AI - ดักจับ Machine-Speed ด้วย Wazuh Stateful Rules & Elastic EQL]]
   - [[สกัดภัย Claude Code API C2 - เทคนิค AI-Native LOTS, KQL-Sigma Hunting & Sentinel Containment]]
   - [[สถาปัตยกรรม Enterprise AI & MCP Gateway (LiteLLM Proxy) - Multi-Model Failover, Sovereign VPC & Guardrails]]
   - [[เหตุโจมตี AI Supply Chain บน Cursor ผ่าน Fireworks AI & Backdoor ใน Claude Code Extension]]
+  - [[แนวทางออกแบบและใช้งาน AI Deep Research Skill (deep-research-custom vs deep-research-os)]]
 - **`03 - Series Agentic AI for Linux`**
 - **`04 - Local AI & AGI-ASI`**
   - [[คู่มือรันโมเดล 1-Bit & Ternary (PrismML Bonsai 27B) แบบ Local - QAT, Vision, MCP & Python Streaming Agent]]
@@ -146,7 +155,9 @@ updated: 2026-12-04
   - [[Untitled]]
   - [[คู่มือการเรียนรู้-ตรรกะและการแก้ไขปัญหาด้วยการเขียนโปรแกรม]]
 - **`02 - CI-CD Pipeline`**
+  - [[คู่มือสร้าง Automated API Security & SAST Pipeline บน GitHub Actions ร่วมกับ Slack Routing & PagerDuty Auto-Resolve]]
 - **`03 - Application Security (AppSec)`**
+  - [[คู่มือออกแบบ API, JWT & OAuth 2.0-OIDC เชิงลึก - ป้องกัน BOLA-IDOR, Token Rotation, PKCE, Scope, state & nonce]]
 - **`04 - Cloud Native & Infrastructure Security`**
 - **`05 - Automation & Tooling`**
   - [[ลบอักขระล่องหน (Zero-Width Characters) ด้วย PowerShell]]
@@ -169,6 +180,7 @@ updated: 2026-12-04
 - **`01 - Thai Cyber Laws (PDPA, CCA, CSA)`**
 - **`02 - Series AI Governance & Law`**
 - **`03 - GRC, ISO-NIST & Security Debt`**
+  - [[คู่มือจัดการความเสี่ยงคู่ค้า (Third-Party VRM) & แม่แบบร่าง TOR ด้าน API Security, SLA, Right to Audit และบทปรับ]]
   - [[หนี้สินด้านความปลอดภัย Security Debt]]
   - [[แม่แบบแจ้งเตือนภัยไซเบอร์องค์กร (Email-Chat Advisory) & แบบทดสอบ Security Awareness (กรณี SYS010)]]
 - **`04 - Copyright, IP & e-Transactions`**
