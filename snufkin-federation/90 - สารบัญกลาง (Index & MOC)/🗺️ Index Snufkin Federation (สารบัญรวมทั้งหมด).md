@@ -3,7 +3,7 @@ type: Index
 category: 90 - สารบัญกลาง (Index & MOC)
 status: active
 tags: [index, moc, rag, snufkin-federation]
-updated: 2026-12-04
+updated: 2026-12-20
 ---
 
 # 🗺️ Index Snufkin Federation (คลังความรู้หลัก & ฐานข้อมูลต้นน้ำ RAG)
@@ -44,6 +44,7 @@ updated: 2026-12-04
 - **`02 - Critical CVEs & Zero-Day`**
   - [[CVE-2026-114938 (Java4Shell) - ช่องโหว่ OpenJDK AVX-512 Base64 RCE, Bash-Ansible Audit & K8s Mitigation]]
   - [[CVE-2026-124286 - ช่องโหว่ Erlang-OTP & Elixir TLS 1.2 Client Bypass, Suricata Lua & Sentinel SOAR]]
+  - [[CVE-2026-19868 - ช่องโหว่ SonicWall SonicOS SSL-VPN บายพาส SAML-MFA & ระบบล่าล็อกอัตโนมัติ sonic-hunter (Docker + Webhook)]]
   - [[CVE-2026-99362 (NFS2ROOT) - ช่องโหว่ Linux Kernel NFS Server (nfsd) Pre-Auth Root RCE]]
   - [[GHSA-7h7w-m82c-x2xg - ช่องโหว่ RubyGems YAML Regexp RCE & Detection Pack]]
 - **`03 - Phishing & Social Eng`**
@@ -52,6 +53,7 @@ updated: 2026-12-04
   - [[วิเคราะห์ภัย Event-Driven Phishing แอบอ้าง M365 ล่ม (EX1550543) & ชุดคำสั่ง KQL ล่า SigninLogs]]
 - **`04 - Data Breach Cases`**
   - [[กรณีศึกษาข้อมูลผู้โดยสารการบินไทยรั่วไหลผ่านระบบ Amadeus GDS & มาตรการยกระดับไซเบอร์ภาคการเงินไทย (ธปท.)]]
+  - [[กรณีศึกษาเจาะระบบ Rosstat (23TB) & ศาลรัสเซีย Pravosudye (Wiper) - กลไก Low-and-Slow Exfiltration, AD Tiering & CII Defense]]
   - [[ช่องโหว่ Web3Auth (tKey) ดูดทรัพย์ Keplr Wallet & คู่มือจัดเก็บคริปโตด้วย SLIP-39 Shamir Backup + Multi-Sig]]
   - [[เหตุการณ์ความปลอดภัย pCloud Pass - Internal API Abuse, Shadow IT Hunting & Sentinel Playbook]]
   - [[เหตุเจาะระบบ College Board (SAT & CSS Profile) - AI-Assisted Breach & Detection Pack]]
@@ -63,6 +65,7 @@ updated: 2026-12-04
   - [[CVE-2026-131914 - ช่องโหว่ ASP.NET Idunno.AntiCsrf Deserialization RCE, KQL & กฎ WAF]]
   - [[กรณีศึกษา Apache Felix (admin-admin) & Encoded Slash (%2F) Bypass - ตั้งค่า Nginx-HAProxy & ทดสอบด้วย cURL-Burp Suite]]
   - [[ช่องโหว่วิกฤต PHP (CVE-2026-115560 Upload Progress RCE & CVE-2026-126714 phpAfterShell) - WAF & Linux DFIR]]
+  - [[ช่องโหว่วิกฤต WordPress RCE (CVE-2026-115252 & CVE-2026-119977) - Nginx-Apache, Wazuh FIM Auto-Remove & ModSecurity CI]]
   - [[สถาปัตยกรรมป้องกันสคริปต์ฝั่ง Client - Strict CSP, DOM Integrity Monitor, FastAPI Collector & Wazuh-Elastic]]
 - **`02 - Series คิดแบบแฮกเกอร์`**
 - **`03 - Pentest & Red Team`**
@@ -100,10 +103,13 @@ updated: 2026-12-04
   - [[Microsoft Sentinel SOAR Playbook - กักกันอีเมล Phishing อัตโนมัติผ่าน Microsoft Graph Soft-Delete]]
   - [[Sentinel SOAR Playbook - สั่ง Block Sign-in & Revoke M365 Sessions อัตโนมัติสกัด AiTM (ARM Template)]]
   - [[คู่มือ Wazuh Active Response ตัดเน็ตอัตโนมัติ - firewall-drop, route-null, netsh & PowerShell STDIN]]
+  - [[สถาปัตยกรรม Cyber Deception & Honeytokens ดักจับ AI Attack ร่วมกับ SOAR EDR Webhook (Flask-Gunicorn-Nginx-Fail2Ban)]]
 - **`02 - SIEM, Logs & Sigma Rules`**
   - [[คู่มือ ModSecurity WAF & การจูน OWASP CRS ลด False Positive ร่วมกับ ELK KQL, Splunk SPL & Slack Alert]]
+  - [[รับมือ AI สร้าง 948 Linux Kernel LPE Exploits ใน 30 ชม. - กฎตรวจจับ Splunk SPL, Sentinel KQL, SOAR & MITRE Linux]]
   - [[สถาปัตยกรรม Wazuh + ELK Stack - ระบบ SIEM-XDR & Data Pipeline แบบเรียลไทม์]]
 - **`03 - Zero Trust & Firewall`**
+  - [[สถาปัตยกรรม 3-2-1-1-0 Air-Gapped Cyber Vault, Cleanroom DR กู้ระบบจาก Wiper & แม่แบบร่าง TOR ด้าน Zero Trust-UEBA]]
   - [[สถาปัตยกรรมเครือข่าย Spine-Leaf vs Zero Trust Architecture (Micro-segmentation)]]
 - **`04 - OS & AD Hardening`**
   - [[BloodHound - Active Directory Attack Path Management]]
@@ -117,6 +123,7 @@ updated: 2026-12-04
 - **`01 - Malware Anatomy`**
   - [[Vinci RAT ผ่าน Microsoft Store - กลไก LOTS, AMSI Bypass & ชุดตรวจจับ Sigma-KQL]]
   - [[มัลแวร์ Android TZRat - แอบสตรีมหน้าจอผ่าน ADB + scrcpy ขโมย OTP, เกณฑ์ MDM & IR Playbook]]
+  - [[มัลแวร์ Mirax Android RAT - กลไก GoldCrypt, Cyrillic Homograph, WebSocket VNC-SOCKS5, กฎ YARA & Python Lab]]
   - [[มัลแวร์ Retadup USB Worm & CoffeeLoader (GPU Sandbox Evasion) - Sysmon, Sigma & YARA]]
   - [[มัลแวร์ SYS010 & Browser Management Abuse - Sigma, KQL, Remediate-SYS010.ps1 & IR Playbook]]
   - [[รับมือภัย Proxyware แฝงไฟล์เกมเถื่อนบน Windows - การไล่ล่าด้วย netstat-taskkill & ซ่อมไฟล์ระบบ DISM-SFC]]
@@ -124,9 +131,11 @@ updated: 2026-12-04
   - [[IR & Containment Playbook - รับมือเครื่องติดมัลแวร์ SoftwareOK Python RAT (py_client_dsv2)]]
   - [[Volatility 3 - Memory Forensics Framework]]
   - [[การล่ามัลแวร์ Memory-Resident (TGR-STA-0049) - กฎ YARA, Invoke-YaraHuntAndDump.ps1 & แกะไฟล์ .dmp ด้วย FLOSS-WinDbg-CAPA]]
+  - [[นิติวิทยาศาสตร์ SAML XML (Golden SAML & XSW), KQL Cross-Log, Wireshark-lxml & สกัดรหัส LSASS ด้วย Volatility 3 + pypykatz]]
   - [[แคมเปญแพ็กเกจ NuGet อันตราย & osk.exe DLL Side-loading - Sigma, KQL & Live Triage]]
 - **`03 - Reverse Eng & Evasion`**
   - [[Ghidra - Software Reverse Engineering Framework]]
+  - [[คู่มือ Reverse Engineering มัลแวร์ Android เชิงลึก - Frida Hooking (SSL-OkHttp-JCA-Native), แกะซ่อม DEX Header & Smali]]
 
 ### 📁 `08 - ความปลอดภัย AI & ระบบเอเจนต์อัจฉริยะ (AI Security)`
 - **`01 - Shadow AI & OWASP LLM`**
@@ -155,11 +164,14 @@ updated: 2026-12-04
   - [[Untitled]]
   - [[คู่มือการเรียนรู้-ตรรกะและการแก้ไขปัญหาด้วยการเขียนโปรแกรม]]
 - **`02 - CI-CD Pipeline`**
+  - [[คู่มือสร้าง AI Cognitive Pentest & Closed-Loop Auto-Remediation บน GitLab CI-CD (Ephemeral K8s, SARIF & Auto-MR)]]
   - [[คู่มือสร้าง Automated API Security & SAST Pipeline บน GitHub Actions ร่วมกับ Slack Routing & PagerDuty Auto-Resolve]]
 - **`03 - Application Security (AppSec)`**
   - [[คู่มือออกแบบ API, JWT & OAuth 2.0-OIDC เชิงลึก - ป้องกัน BOLA-IDOR, Token Rotation, PKCE, Scope, state & nonce]]
 - **`04 - Cloud Native & Infrastructure Security`**
+  - [[คู่มือ Kubernetes Immutable Infrastructure, Checkov CI, OPA Rego + Unit Test & Gatekeeper สกัด Linux LPE]]
 - **`05 - Automation & Tooling`**
+  - [[คู่มือเข้ารหัส Secrets ด้วย Mozilla SOPS + Age, ถอดรหัสใน RAM & จำกัดสิทธิ์ SSH Forced Command + Chroot SFTP บน CI-CD]]
   - [[ลบอักขระล่องหน (Zero-Width Characters) ด้วย PowerShell]]
 - **`06 - GRC & Collaborative Culture`**
 - **`07 - Supply Chain & SBOM`**
@@ -181,6 +193,7 @@ updated: 2026-12-04
 - **`02 - Series AI Governance & Law`**
 - **`03 - GRC, ISO-NIST & Security Debt`**
   - [[คู่มือจัดการความเสี่ยงคู่ค้า (Third-Party VRM) & แม่แบบร่าง TOR ด้าน API Security, SLA, Right to Audit และบทปรับ]]
+  - [[นโยบาย BYOD, ข้อตกลง e-Signature & ประกาศเตือนภัยองค์กรรับมือ Proxyware แฝงโปรแกรมเถื่อน]]
   - [[หนี้สินด้านความปลอดภัย Security Debt]]
   - [[แม่แบบแจ้งเตือนภัยไซเบอร์องค์กร (Email-Chat Advisory) & แบบทดสอบ Security Awareness (กรณี SYS010)]]
 - **`04 - Copyright, IP & e-Transactions`**
