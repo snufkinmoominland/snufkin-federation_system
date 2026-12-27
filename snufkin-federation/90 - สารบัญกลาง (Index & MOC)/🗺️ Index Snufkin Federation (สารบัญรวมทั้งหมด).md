@@ -50,6 +50,7 @@ updated: 2026-12-20
 - **`03 - Phishing & Social Eng`**
   - [[Social-Engineer Toolkit (SET) - Phishing Simulation]]
   - [[รับมือภัย AiTM & Vishing บน M365 (Vortex & Cinder) - FIDO2, Token Protection, KQL & IR Playbook]]
+  - [[Targeted Vishing แอบอ้างคู่ค้าขอคืนสิทธิ์เข้าระบบ - สัญญาณเตือนสำเนียง, OSINT + AI Pretext & Vendor Verification SOP]]
   - [[วิเคราะห์ภัย Event-Driven Phishing แอบอ้าง M365 ล่ม (EX1550543) & ชุดคำสั่ง KQL ล่า SigninLogs]]
 - **`04 - Data Breach Cases`**
   - [[กรณีศึกษาข้อมูลผู้โดยสารการบินไทยรั่วไหลผ่านระบบ Amadeus GDS & มาตรการยกระดับไซเบอร์ภาคการเงินไทย (ธปท.)]]
@@ -143,6 +144,7 @@ updated: 2026-12-20
 - **`02 - AI Agents & MCP Security`**
   - [[คู่มือ SERP API สำหรับ AI Agent, RAG Grounding & งาน OSINT (Python & 8 ผู้ให้บริการ)]]
   - [[รับมือภัย ARTEX Multi-Agent AI - ดักจับ Machine-Speed ด้วย Wazuh Stateful Rules & Elastic EQL]]
+  - [[ภูมิทัศน์ Offensive AI Agent (Offsec Harness Index) - 156 โครงการ, ARTEX, CAIRN & แนวเฝ้าระวังเชิงพฤติกรรมช่วงวันหยุดยาว]]
   - [[สกัดภัย Claude Code API C2 - เทคนิค AI-Native LOTS, KQL-Sigma Hunting & Sentinel Containment]]
   - [[สถาปัตยกรรม Enterprise AI & MCP Gateway (LiteLLM Proxy) - Multi-Model Failover, Sovereign VPC & Guardrails]]
   - [[เหตุโจมตี AI Supply Chain บน Cursor ผ่าน Fireworks AI & Backdoor ใน Claude Code Extension]]
