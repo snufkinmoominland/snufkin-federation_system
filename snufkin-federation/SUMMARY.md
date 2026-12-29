@@ -152,6 +152,7 @@
     * [คู่มือ Kubernetes Immutable Infrastructure, Checkov CI, OPA Rego + Unit Test & Gatekeeper สกัด Linux LPE](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/04 - Cloud Native & Infrastructure Security/คู่มือ Kubernetes Immutable Infrastructure, Checkov CI, OPA Rego + Unit Test & Gatekeeper สกัด Linux LPE.md>)
   * [05 - Automation & Tooling](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/05 - Automation & Tooling/README.md>)
     * [คู่มือเข้ารหัส Secrets ด้วย Mozilla SOPS + Age, ถอดรหัสใน RAM & จำกัดสิทธิ์ SSH Forced Command + Chroot SFTP บน CI-CD](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/05 - Automation & Tooling/คู่มือเข้ารหัส Secrets ด้วย Mozilla SOPS + Age, ถอดรหัสใน RAM & จำกัดสิทธิ์ SSH Forced Command + Chroot SFTP บน CI-CD.md>)
+    * [50 ไอเดียโปรเจกต์ Python Cyber Security Scripting - 5 หมวด (Network, System, Log-IDS, Socket-API, Database)](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/05 - Automation & Tooling/50 ไอเดียโปรเจกต์ Python Cyber Security Scripting - 5 หมวด (Network, System, Log-IDS, Socket-API, Database).md>)
     * [ลบอักขระล่องหน (Zero-Width Characters) ด้วย PowerShell](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/05 - Automation & Tooling/ลบอักขระล่องหน (Zero-Width Characters) ด้วย PowerShell.md>)
   * [06 - GRC & Collaborative Culture](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/06 - GRC & Collaborative Culture/README.md>)
   * [07 - Supply Chain & SBOM](<09 - วิศวกรรมซอฟต์แวร์ปลอดภัย & ซัพพลายเชน (DevSecOps)/07 - Supply Chain & SBOM/README.md>)

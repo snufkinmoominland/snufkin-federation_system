@@ -174,6 +174,7 @@ updated: 2026-12-20
   - [[คู่มือ Kubernetes Immutable Infrastructure, Checkov CI, OPA Rego + Unit Test & Gatekeeper สกัด Linux LPE]]
 - **`05 - Automation & Tooling`**
   - [[คู่มือเข้ารหัส Secrets ด้วย Mozilla SOPS + Age, ถอดรหัสใน RAM & จำกัดสิทธิ์ SSH Forced Command + Chroot SFTP บน CI-CD]]
+  - [[50 ไอเดียโปรเจกต์ Python Cyber Security Scripting - 5 หมวด (Network, System, Log-IDS, Socket-API, Database)]]
   - [[ลบอักขระล่องหน (Zero-Width Characters) ด้วย PowerShell]]
 - **`06 - GRC & Collaborative Culture`**
 - **`07 - Supply Chain & SBOM`**
